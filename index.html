@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ThreadVault — Local Chat Backup</title>
+<meta name="description" content="ThreadVault backs up your Claude conversations to local Markdown files. 100% local — no account, no server, no tracking." />
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #0e0f1d; color: #e9e8ff;
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 22px 80px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 34px; text-decoration: none; color: inherit; }
+  .mark { width: 38px; height: 38px; border-radius: 11px; background: linear-gradient(135deg,#7c6cff,#4a3ad6);
+          display: grid; place-items: center; font-weight: 800; color: #fff; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; letter-spacing: -0.3px; }
+  .tagline { color: #9494bb; font-size: 15px; margin: 0 0 30px; }
+  p, li { color: #cfcee9; }
+  a { color: #a99cff; }
+  .callout { border: 1px solid #3a3b6e; background: #15162e; border-radius: 12px; padding: 16px 18px; margin: 0 0 30px; }
+  .callout strong { color: #fff; }
+  .links { display: grid; gap: 12px; margin: 0 0 8px; }
+  a.card {
+    display: block; border: 1px solid #2a2b50; background: #141530; border-radius: 12px;
+    padding: 16px 18px; text-decoration: none; color: inherit;
+  }
+  a.card:hover { border-color: #4a4b8a; background: #171832; }
+  a.card .t { display: block; font-weight: 600; color: #fff; }
+  a.card .d { display: block; font-size: 14px; color: #9494bb; }
+  footer { margin-top: 52px; padding-top: 18px; border-top: 1px solid #262748; color: #7f80a8; font-size: 13.5px; }
+  footer a { color: #9d99d8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="./"><span class="mark">T</span><strong>ThreadVault</strong></a>
+
+  <h1>ThreadVault — Local Chat Backup</h1>
+  <p class="tagline">Back up Claude chats to clean Markdown, code and artifacts as a ZIP.</p>
+
+  <div class="callout">
+    <strong>100% local:</strong> no account, no server, no tracking. Every byte stays on your computer.
+  </div>
+
+  <div class="links">
+    <a class="card" href="./privacy-policy.html">
+      <span class="t">Privacy Policy</span>
+      <span class="d">What the extension can read, what it stores on your device, and the one network request it makes.</span>
+    </a>
+    <a class="card" href="./terms.html">
+      <span class="t">Terms of Service</span>
+      <span class="d">Licence, price and payment, disclaimers and governing law.</span>
+    </a>
+    <a class="card" href="./refund-policy.html">
+      <span class="t">Refund Policy</span>
+      <span class="d">14 days, no questions asked. How to request a refund.</span>
+    </a>
+  </div>
+
+  <footer>
+    Support: <a href="mailto:tempgong@gmail.com">tempgong@gmail.com</a><br />
+    ThreadVault is an independent tool and is not affiliated with, endorsed by, or sponsored by
+    Anthropic. “Claude” is a trademark of Anthropic, PBC.
+  </footer>
+</div>
+</body>
+</html>

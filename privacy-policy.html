@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — ThreadVault</title>
+<meta name="description" content="ThreadVault processes everything locally in your browser. No accounts, no servers, no analytics." />
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #0e0f1d; color: #e9e8ff;
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 22px 80px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 34px; text-decoration: none; color: inherit; }
+  .mark { width: 38px; height: 38px; border-radius: 11px; background: linear-gradient(135deg,#7c6cff,#4a3ad6);
+          display: grid; place-items: center; font-weight: 800; color: #fff; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; letter-spacing: -0.3px; }
+  .eff { color: #9494bb; font-size: 14px; margin: 0 0 34px; }
+  h2 { font-size: 18px; margin: 34px 0 8px; }
+  p, li { color: #cfcee9; }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 14.5px; }
+  th, td { border: 1px solid #2a2b50; padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #171832; color: #b9b7e6; font-weight: 600; }
+  code { background: #171832; border: 1px solid #2a2b50; border-radius: 5px; padding: 1px 5px; font-size: 14px; }
+  .callout { border: 1px solid #3a3b6e; background: #15162e; border-radius: 12px; padding: 16px 18px; margin: 22px 0; }
+  .callout strong { color: #fff; }
+  a { color: #a99cff; }
+  footer { margin-top: 52px; padding-top: 18px; border-top: 1px solid #262748; color: #7f80a8; font-size: 13.5px; }
+  footer a { color: #9d99d8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="./"><span class="mark">T</span><strong>ThreadVault</strong></a>
+
+  <h1>Privacy Policy</h1>
+  <p class="eff">Effective date: 7 December 2026 · Last updated: 7 December 2026</p>
+
+  <div class="callout">
+    <strong>The short version:</strong> ThreadVault runs entirely on your computer. It has no servers,
+    no accounts, no analytics and no advertising. Your conversations are read from the page you have
+    open, converted to Markdown in your browser, and saved to a file or folder that you choose.
+    Nothing about your chats is ever transmitted anywhere.
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>
+    ThreadVault (“the extension”, “we”) is a browser extension for Google Chrome
+    that backs up conversations from claude.ai to Markdown files on your own device. This policy
+    explains what the extension does with information. It applies to the extension and to this
+    website.
+  </p>
+
+  <h2>2. What the extension can read</h2>
+  <p>
+    ThreadVault reads the content of a claude.ai page <em>only when you open the extension</em>
+    (or when you turn on auto-backup, at the interval you selected) and only on
+    <code>claude.ai</code>. It reads the visible text of the conversation, code blocks, tables and
+    artifacts so it can convert them to Markdown. It does not read other websites, your browsing
+    history, your keystrokes, your clipboard, your files, or any other tab.
+  </p>
+
+  <h2>3. Where your data goes — nowhere</h2>
+  <ul>
+    <li>All parsing, conversion, merging and ZIP creation happen inside your browser.</li>
+    <li>There is no ThreadVault server, and the extension contains no analytics, telemetry or crash reporting SDKs.</li>
+    <li>Exports are written through Chrome's own download and File System Access APIs to a location you pick.</li>
+    <li>We cannot see, access, restore or delete your backups. Only you hold them.</li>
+  </ul>
+
+  <h2>4. What is stored on your device</h2>
+  <table>
+    <thead><tr><th>What</th><th>Where</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Saved chats (the Markdown you captured with “Save to library”)</td><td><code>chrome.storage.local</code></td><td>So you can merge chats or build a Context Pack later</td></tr>
+      <tr><td>Settings (file name pattern, auto-backup interval, plan state)</td><td><code>chrome.storage.local</code></td><td>To remember your preferences</td></tr>
+      <tr><td>Backup folder handle</td><td>Browser IndexedDB</td><td>So auto-backup can write to the folder you chose, without asking every time</td></tr>
+      <tr><td>License key and its verification date</td><td><code>chrome.storage.local</code></td><td>To keep Pro features unlocked offline</td></tr>
+    </tbody>
+  </table>
+  <p>
+    This data never syncs to your Google account or to us. Chrome's “sync” does not include
+    <code>chrome.storage.local</code>. You can delete saved chats in Settings at any time, and
+    uninstalling the extension removes everything it stored.
+  </p>
+
+  <h2>5. The one network request</h2>
+  <p>
+    If you buy a Pro license and press <strong>Verify key</strong>, the extension sends your license
+    key to the Lemon Squeezy license API (<code>api.lemonsqueezy.com</code>) to confirm it is active.
+    That request contains the key and standard HTTP headers — never conversation content, never a
+    chat title, never your browsing data. The result is stored locally and re-checked at most when
+    the offline grace period ends. Free users generate no network requests at all.
+  </p>
+  <p>
+    Payments are handled by Lemon Squeezy as merchant of record. When you buy, Lemon Squeezy's own
+    privacy policy applies to the checkout; we receive your email address and order details from them.
+  </p>
+
+  <h2>6. Permissions and why they are needed</h2>
+  <table>
+    <thead><tr><th>Permission</th><th>What it is for</th></tr></thead>
+    <tbody>
+      <tr><td><code>activeTab</code>, host access to <code>claude.ai</code></td><td>Read the conversation you are looking at, only after you click the extension</td></tr>
+      <tr><td><code>scripting</code></td><td>Attach the read-only parser to a Claude tab that was already open when you installed ThreadVault</td></tr>
+      <tr><td><code>downloads</code></td><td>Save the Markdown file or ZIP bundle you asked for</td></tr>
+      <tr><td><code>storage</code>, <code>unlimitedStorage</code></td><td>Keep your saved-chat library and settings on this device</td></tr>
+      <tr><td><code>alarms</code></td><td>Run auto-backup at the interval you chose</td></tr>
+      <tr><td><code>offscreen</code></td><td>Write to your backup folder while the popup is closed</td></tr>
+      <tr><td><code>api.lemonsqueezy.com</code></td><td>Verify a Pro license key</td></tr>
+    </tbody>
+  </table>
+
+  <h2>7. No tracking, no profiling, no ads</h2>
+  <p>
+    We do not create user profiles, do not use cookies for tracking, do not sell or share data, and
+    do not use your conversations to train anything. There is nothing to opt out of.
+  </p>
+
+  <h2>8. Children</h2>
+  <p>ThreadVault is a productivity tool for general audiences and is not directed at children under 13.</p>
+
+  <h2>9. Your rights</h2>
+  <p>
+    Because we never receive your data, requests to access, correct, export or erase it are fulfilled
+    by you, on your device: delete saved chats in Settings, delete the exported files wherever you
+    saved them, and uninstall the extension to remove all stored settings. For order and payment data
+    held by Lemon Squeezy, contact them or us and we will help.
+  </p>
+
+  <h2>10. Changes</h2>
+  <p>
+    If this policy changes, the new version will be published on this page with a new effective date.
+    Material changes will also be noted in the extension's release notes.
+  </p>
+
+  <h2>11. Contact</h2>
+  <p>
+    Questions about privacy: <a href="mailto:tempgong@gmail.com">tempgong@gmail.com</a>.
+  </p>
+
+  <footer>
+    ThreadVault is an independent tool and is not affiliated with, endorsed by, or sponsored by
+    Anthropic. “Claude” is a trademark of Anthropic, PBC.
+    · <a href="./terms.html">Terms of Service</a>
+    · <a href="./refund-policy.html">Refund Policy</a>
+  </footer>
+</div>
+</body>
+</html>
